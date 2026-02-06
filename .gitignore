@@ -1,0 +1,16 @@
+# 1. Ignorar absolutamente todo
+/*
+
+# 2. Permitir la carpeta 'lib' y todo su contenido
+!/lib/
+
+# 3. Permitir archivos específicos de la raíz
+!.gitignore
+!.metadata
+!README.md
+!analysis_options.yaml
+!pubspec.yaml
+
+# 4. Ignorar archivos temporales de sistema que se cuelen
+.DS_Store
+Thumbs.db
